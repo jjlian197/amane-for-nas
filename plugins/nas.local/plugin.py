@@ -593,8 +593,8 @@ class Plugin(PlaybackPlugin):
     def descriptor(cls) -> SourceDescriptor:
         return SourceDescriptor(
             id=SOURCE_ID,
-            name="本机文件",
-            version="0.3.1",
+            name="映流",
+            version="0.3.2",
             api_version="1",
             capabilities=frozenset({SourceCapability.PLAYBACK}),
         )

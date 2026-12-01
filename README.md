@@ -10,8 +10,8 @@
 
 宿主补丁基于上游 Amane。上游 GPL-3.0 许可证随 Release 附件提供。
 
-## 本机与 NAS 文件播放插件
+## 映流 · 本机与 NAS 播放
 
-[插件源码与安装说明](plugins/nas.local/) · [下载播放插件 0.3.1](https://github.com/jjlian197/amane-for-nas/releases/tag/playback-v0.3.1)
+[插件源码与安装说明](plugins/nas.local/) · [下载映流 0.3.2](https://github.com/jjlian197/amane-for-nas/releases/tag/playback-v0.3.2)
 
 插件 ID 为 nas.local，支持已入库视频直连、FFmpeg HLS 兼容播放和外挂字幕。
