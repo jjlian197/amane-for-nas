@@ -121,7 +121,7 @@ class Plugin(OrganizePlugin, ActorImagePushPlugin):
         return SourceDescriptor(
             id="amane-nas.organizer",
             name="Amane for NAS",
-            version="0.8.0",
+            version="0.9.0",
             capabilities=frozenset({SourceCapability.ORGANIZE, SourceCapability.ACTOR_IMAGE_PUSH}),
         )
 

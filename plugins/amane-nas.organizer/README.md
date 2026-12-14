@@ -1,6 +1,6 @@
 # Amane for NAS 原生整理插件
 
-宿主为应用了 `amane-v0.31.0-organize-plugin.patch` 的 Amane v0.31.0。以补丁后的 Amane 源码运行或构建宿主，再从「管理 → 插件」上传 `amane-nas-organizer-0.8.0.zip`。第三方插件 ID 为 `amane-nas.organizer`。分发包的连接参数和目录默认留空。
+宿主为应用了 `amane-v0.33.0-organize-plugin.patch` 的上游 Amane `v0.33.0`（可通过仓库根目录的 `./scripts/apply-patch.sh` 或 `.\scripts\apply-patch.ps1` 一键应用；旧版 `v0.31.0` 用户请参考 `patches/amane-v0.31.0-organize-plugin.patch`）。以补丁后的 Amane 源码运行或构建宿主，再从「管理 → 插件」上传 `amane-nas-organizer-0.9.0.zip`（可通过 `./scripts/build-release.sh` 生成或直接从 Release 下载）。第三方插件 ID 为 `amane-nas.organizer`。分发包的连接参数和目录默认留空。
 
 1. 在 Amane 中将下载完成目录建为媒体库。需要物理搬运时选择「移动」，并启用「写入 NFO」及所需图片资源。
 2. 将 NAS 归档目录配置为宿主可访问的安全目录。归档目录与下载区媒体库须彼此独立。插件设置中的 `library_id` 为下载区媒体库 ID，`archive_dir` 为归档目录的绝对路径，`group` 为可选分组。
